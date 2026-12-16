@@ -15,6 +15,10 @@ application {
     applicationDefaultJvmArgs = listOf("-Dio.ktor.development=$isDevelopment")
 }
 
+kotlin {
+    jvmToolchain(22)
+}
+
 dependencies {
     implementation(projects.shared)
     implementation(libs.logback)
